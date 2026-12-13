@@ -1,0 +1,9 @@
+2026-12-13T09:00:00Z level=INFO event=service_started user=system src_ip=127.0.0.1 message="Authentication service started"
+2026-12-13T09:01:00Z level=WARNING event=login_failed user=alex src_ip=192.0.2.10 message="Invalid password"
+2026-12-13T09:02:00Z level=WARNING event=login_failed user=alex src_ip=192.0.2.10 message="Invalid password"
+2026-12-13T09:03:00Z level=WARNING event=login_failed user=alex src_ip=192.0.2.10 message="Invalid password"
+2026-12-13T09:04:00Z level=WARNING event=login_failed user=alex src_ip=192.0.2.10 message="Invalid password"
+2026-12-13T09:05:00Z level=WARNING event=login_failed user=alex src_ip=192.0.2.10 message="Invalid password"
+2026-12-13T09:06:00Z level=INFO event=account_locked user=alex src_ip=192.0.2.10 message="account_locked after repeated failures"
+2026-12-13T09:07:00Z level=HIGH event=malware_detected user=workstation src_ip=192.0.2.20 message="malware_detected by endpoint scanner"
+not-a-valid-log-line
