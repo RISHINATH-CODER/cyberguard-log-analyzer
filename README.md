@@ -134,7 +134,3 @@ python -m pytest
 - Detection rules are basic and may produce false positives or miss events.
 - Timestamps are grouped as supplied; the current version does not correlate events across time zones.
 - Future improvements could include configurable rules, support for additional log formats, richer test fixtures, and HTML reports.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
